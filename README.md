@@ -42,8 +42,6 @@ Personal portfolio website with responsive design and animations.
 
 Weather forecast application with API integration and responsive UI.
 
-## 📸 Preview
-
 ## 📁 Folder Structure
 
 ```text
@@ -67,3 +65,7 @@ Farooqui Zaid
 GitHub: https://github.com/Zaid-dev12
 
 Portfolio: https://phenomenal-genie-47181f.netlify.app/
+
+## Preview
+
+![Portfolio Screenshot](Screenshot.png)
